@@ -6,3 +6,4 @@ Integrated Huawei Account Kit for secure user authentication, including registra
 Designed and built a responsive UI optimized for mobile platforms
 Developed RESTful APIs to handle data flow between the client and server
 Focused on modular, scalable code structure and secure data handling
+# notepad-project-main
